@@ -2,7 +2,7 @@
 
 **Course:** Deep Learning CIE
 
-**Project:** CIE-1 — Q1 CNN Comparison
+**Project:** CIE — Q2 CNN Comparison
 
 ## Overview
 
@@ -26,7 +26,7 @@ The script also plots test accuracy across epochs, visualizes intermediate featu
 ## Project structure
 
 ```text
-Q1_CNN_Comparison/
+Q2 CNN_Comparision/
 ├── cnn_comparison.py
 ├── README.md
 ├── requirements.txt
