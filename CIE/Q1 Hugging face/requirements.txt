@@ -1,0 +1,5 @@
+torch>=2.0
+numpy>=1.23
+matplotlib>=3.7
+datasets>=2.14
+huggingface_hub>=0.19
